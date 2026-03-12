@@ -1,0 +1,16 @@
+{
+  "name": "log-summarizer",
+  "version": "1.0.0",
+  "description": "Daily log summarizer with email reporting",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "run-once": "node src/jobs/summarizerJob.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^8.0.2"
+  }
+}
+
