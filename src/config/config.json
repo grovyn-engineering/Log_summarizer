@@ -1,0 +1,9 @@
+{
+  "runTime": "12:45",
+  "timeZone": "Asia/Calcutta",
+  "logsDirectory": "./logs",
+  "outputDirectory": "./output",
+  "email": {
+    "recipients": ["test@gmail.com"]
+  }
+}
